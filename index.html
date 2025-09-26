@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SETE</title>
+    <meta name="description"
+        content="O aplicativo SETE foi desenvolvido para atletas de esportes de quadra, oferecendo ferramentas para melhorar performance e conectar a comunidade esportiva." />
+
+    <link rel="stylesheet" href="/css/style.css" />
+    <link rel="stylesheet" href="/css/home.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Favicon -->
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎯</text></svg>" />
+
+</head>
+
+<body>
+    <header>
+        <div class="container header-container">
+            <a href="/index.html" class="logo">
+                <img src="/assets/logoSete.svg" alt="Logo da SETE" class="logo-img">
+                <span>SETE</span>
+            </a>
+
+            <button class="mobile-menu-btn" aria-label="Abrir menu">☰</button>
+
+            <ul class="nav-menu">
+                <li><a href="/index.html">Início</a></li>
+                <li><a href="/privacy.html">Privacidade</a></li>
+                <li><a href="/contact.html">Contato</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- Seção Hero -->
+        <section id="hero">
+            <div class="container hero-content">
+                <h1 class="hero-title">SETE: Sua performance esportiva no <span class="text-primary"> próximo&nbsp;nível</span>.</h1>
+                <p class="hero-subtitle">Registre, evolua e compartilhe sua paixão com métricas exclusivas que nenhum
+                    outro app oferece</p>
+
+                <div class="hero-benefits">
+                    <div class="benefit-item">
+                        <div class="benefit-icon">📊</div>
+                        <h3>Métricas Avançadas</h3>
+                        <p>Acompanhe suas partidas com métricas exclusivas</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">🎯</div>
+                        <h3>Metas e Motivação</h3>
+                        <p>Mantenha sua motivação com Streaks de treinos e metas inteligentes.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">⌚️</div>
+                        <h3>Integração Total</h3>
+                        <p>Monitore seus treinos em tempo real direto do seu Apple Watch.</p>
+
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">👥</div>
+                        <h3>Comunidade</h3>
+                        <p>Compartilhe resultados com amigos e mantenha uma competitividade saudável.</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-icon">📈</div>
+                        <h3>Histórico de Evolução</h3>
+                        <p>Acesse todo o seu histórico de treinos e acompanhe sua evolução.</p>
+                    </div>
+                </div>
+
+                <div class="app-badges">
+                    <a href="https://apps.apple.com/br/app/sete-esporte-e-performance/id6751563867" class="app-badge">Disponível na App Store</a>
+                    <a href="https://www.instagram.com/sete7app?igsh=MXNpNHJ5emJ6NXhpYQ==" class="app-badge" target="_blank">
+                        Siga nosso Instagram
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo"><span>SETE</div>
+
+            <ul class="footer-links">
+                <li><a href="/index.html">Início</a></li>
+                <li><a href="/privacy.html">Privacidade</a></li>
+                <li><a href="/contact.html">Contato</a></li>
+            </ul>
+
+            <p class="copyright">© 2025 SETE App. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Menu mobile (para futura implementação se desejar)
+        const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+        const navMenu = document.querySelector('.nav-menu');
+
+        mobileMenuBtn?.addEventListener('click', () => {
+            if (navMenu.style.display === 'flex') {
+                navMenu.style.display = 'none';
+            } else {
+                navMenu.style.display = 'flex';
+                navMenu.style.flexDirection = 'column';
+                navMenu.style.position = 'absolute';
+                navMenu.style.backgroundColor = '#000';
+                navMenu.style.top = '60px';
+                navMenu.style.right = '20px';
+                navMenu.style.padding = '1rem';
+                navMenu.style.borderRadius = '8px';
+            }
+        });
+    </script>
+</body>
+
+</html>
